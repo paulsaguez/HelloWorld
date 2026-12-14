@@ -2,8 +2,8 @@
 
 ## About
 
-A simple repo for learning git
+Un simple repo pour apprendre git
 
 ## Author
 
-Insert your name here
+Paul SAGUEZ, DOGRH
